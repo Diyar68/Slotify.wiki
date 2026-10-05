@@ -27,7 +27,7 @@ The main goals of the application are:
 
 The first version focuses on the core appointment booking workflow.
 
-### Provider
+**Provider**
 
 A provider can:
 
@@ -40,7 +40,7 @@ A provider can:
 - Mark completed appointments as `COMPLETED`.
 - Mark missed appointments as `NO_SHOW`.
 
-### Customer
+**Customer**
 
 A customer does not need an account.
 
@@ -74,13 +74,13 @@ Customers are also not stored as separate entities in V1. Customer contact infor
 
 ## Technology
 
-### Backend
+**Backend**
 
 - Java
 - Spring Boot
 - PostgreSQL
 
-### Frontend
+**Frontend**
 
 - React *(planned for a later development stage)*
 
