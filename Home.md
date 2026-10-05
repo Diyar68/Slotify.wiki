@@ -62,7 +62,7 @@ A customer can:
 V1 currently consists of four main entities:
 
 - **Provider** – The registered user who offers appointments.
-- **Service** – A service offered by a provider with a defined duration.
+- **ServiceOffering** – A service offered by a provider with a defined duration.
 - **Availability** – The recurring weekly availability of a provider.
 - **Appointment** – A booking containing the selected service, time, status, and customer contact information.
 
