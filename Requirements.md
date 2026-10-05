@@ -1,6 +1,6 @@
 # Requirements
 
-## Provider
+**Provider**
 
 - Register and login
 - Create and manage services
@@ -12,7 +12,7 @@
 - Mark appointments as no-show
 - Share public booking page
 
-## Customer
+**Customer**
 
 - Open booking page without an account
 - Select a service
