@@ -1,1 +1,1 @@
-![Domain Model V1 05.10.2026](Domain_Model_V1_05.10.2026.png)
+![Domain Model V1 05.10.2026](Domain_Model_V1_ 05.10.2026.png)
