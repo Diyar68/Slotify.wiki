@@ -42,7 +42,7 @@ Two Providers cannot use the same booking slug.
 
 ---
 
-# 2. Service
+# 2. ServiceOffering
 
 **BR-S01 – Service Name**
 
