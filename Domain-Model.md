@@ -1,1 +1,1 @@
-picture
+![Domain Model V1 05.10.2026](Domain_Model_V1_05_10_2026.png)
